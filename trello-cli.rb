@@ -5,21 +5,21 @@
 class TrelloCli < Formula
   desc "A cross-platform CLI for Trello with machine-friendly JSON output"
   homepage "https://github.com/Scale-Flow/trello-cli"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Scale-Flow/trello-cli/releases/download/v1.0.0/trello-cli_1.0.0_darwin_amd64.tar.gz"
-      sha256 "35bea7f222eb95ef6ea3f135ce160794f4bf35816fcfb9d44221e5227899a77f"
+      url "https://github.com/Scale-Flow/trello-cli/releases/download/v1.1.0/trello-cli_1.1.0_darwin_amd64.tar.gz"
+      sha256 "a5ac78482feaa9accd51bfce873412c531334039f27ee11ceaf2584ad91925c4"
 
       define_method(:install) do
         bin.install "trello"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Scale-Flow/trello-cli/releases/download/v1.0.0/trello-cli_1.0.0_darwin_arm64.tar.gz"
-      sha256 "b32857eee1bc830b292c354342c104e59896675c5ed592f91c19e626500c29ce"
+      url "https://github.com/Scale-Flow/trello-cli/releases/download/v1.1.0/trello-cli_1.1.0_darwin_arm64.tar.gz"
+      sha256 "5fa800e2b6e8e57ca2b38a8b917d3f8544f5f39d09da51981dc4b54c610f9556"
 
       define_method(:install) do
         bin.install "trello"
@@ -29,15 +29,15 @@ class TrelloCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Scale-Flow/trello-cli/releases/download/v1.0.0/trello-cli_1.0.0_linux_amd64.tar.gz"
-      sha256 "d9667d6d2da09e824cf25c804d6ac468864e457e94e368a4a56c553326bb0867"
+      url "https://github.com/Scale-Flow/trello-cli/releases/download/v1.1.0/trello-cli_1.1.0_linux_amd64.tar.gz"
+      sha256 "b4e6525fb57e9c214e437f0fe007b866340ec4710d649f9a6b56d5d9be20d22b"
       define_method(:install) do
         bin.install "trello"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Scale-Flow/trello-cli/releases/download/v1.0.0/trello-cli_1.0.0_linux_arm64.tar.gz"
-      sha256 "21e34a587e056e96dd708e2bc4307bb125d9dfb882c1e2a3d8950d6ed73dff6a"
+      url "https://github.com/Scale-Flow/trello-cli/releases/download/v1.1.0/trello-cli_1.1.0_linux_arm64.tar.gz"
+      sha256 "af6eec34b991687fe402ca33b10cf393797b3eae80ef63a9285753bd4f6a59d6"
       define_method(:install) do
         bin.install "trello"
       end
